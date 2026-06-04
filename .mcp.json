@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mnb-rates": {
+      "type": "http",
+      "url": "https://mnb-rates.medvekoma.net/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MNB_AUTH_SECRET}"
+      }
+    }
+  }
+}
